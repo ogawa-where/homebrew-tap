@@ -1,6 +1,6 @@
 cask "minimal-timecard" do
-  version "1.0.0"
-  sha256 "3d291ad39a387dc64efb2da28c948c054983b9a0fc1d00b1724e581174d40e76"
+  version "1.0.1"
+  sha256 "05d5ce603bd1df8f1d9cbcde29ef1253d261f13bf2f95d2a7de2d781f16c1035"
 
   url "https://github.com/ogawa-where/minimal-timecard-mac/releases/download/v#{version}/MinimalTimecard.zip"
   name "MinimalTimecard"
