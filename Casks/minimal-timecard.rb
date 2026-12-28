@@ -7,7 +7,7 @@ cask "minimal-timecard" do
   desc "Ultra-simple menu bar timecard app for macOS"
   homepage "https://github.com/ogawa-where/minimal-timecard-mac"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "MinimalTimecard.app"
 
